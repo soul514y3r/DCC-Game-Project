@@ -1,5 +1,7 @@
+using System;
 using System.Collections.Generic;
 using Mono.Cecil.Cil;
+using UnityEditor.Timeline.Actions;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UIElements;
@@ -10,10 +12,11 @@ public class MainMenuScript : MonoBehaviour
     Button ContinueBut;
     Button EndBut;
 
-    public List<UnityEvent> events = new List<UnityEvent>();
+    public UnityEvent ContinueEvent;
     
     void Awake()
     {
+        
         renderer = gameObject.GetComponent<PanelRenderer>();
     }
 
@@ -29,6 +32,7 @@ public class MainMenuScript : MonoBehaviour
     void OnUI(PanelRenderer renderer, VisualElement Root)
     {
         ContinueBut = Root.Q<Button>("ContinueBut");
+        ContinueBut.clicked += ContinueEvent.Invoke;
         if (ContinueBut == null)
         Debug.LogError("Didn't continue");
         else
@@ -46,6 +50,7 @@ public class MainMenuScript : MonoBehaviour
         
 
     }
+    
 
 
     void Update()
