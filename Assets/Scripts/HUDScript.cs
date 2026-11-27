@@ -37,16 +37,24 @@ public class HUDScript : MonoBehaviour
             
             
         }
+        Root.dataSource = EnemyScript.Instance;
     }
 
     void Consume(string Item)
     {
         Debug.Log("You consumed " + Item);
+        EnemyScript.Instance.Attack();
     }
 
     void Attack(string Action)
     {
         Debug.Log("You Did a " + Action + " Against the enemy");
+        if(PlayerScript.Instance.IsEmpowered)
+        PlayerScript.Instance.Smite();
+        else
+        PlayerScript.Instance.DealDamage();
+        
+        EnemyScript.Instance.Attack();
     }
 
 }

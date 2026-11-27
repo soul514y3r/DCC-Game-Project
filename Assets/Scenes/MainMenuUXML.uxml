@@ -1,6 +1,6 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/DCC.uss?fileID=7433441132597879392&amp;guid=bdb48415ec21757469339c611b11e957&amp;type=3#DCC"/>
-    <ui:VisualElement name="Root" style="flex-grow: 1;">
+    <ui:VisualElement name="Root" picking-mode="Ignore" style="flex-grow: 1;">
         <ui:Button text="Continue" name="ContinueBut" class="button" style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255);"/>
         <ui:Button text="Continue" name="EndBut" class="button"/>
     </ui:VisualElement>

@@ -148,8 +148,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1a4baf08666b1e3f5985b575454bd6d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
-  HasSecretKey: 0
+  HasSecretKey: 1
   IsEmpowered: 0
+  playerObject: {fileID: 11400000, guid: d0c22c2b1c9237487937654b0bc65b5e, type: 2}
 --- !u!4 &536761593
 Transform:
   m_ObjectHideFlags: 0
@@ -311,7 +312,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b94167f30c6292cfd8e199f52c3d6158, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  instance: {fileID: 0}
 --- !u!1 &1268686798
 GameObject:
   m_ObjectHideFlags: 0
@@ -324,6 +324,7 @@ GameObject:
   - component: {fileID: 1268686800}
   - component: {fileID: 1268686799}
   - component: {fileID: 1268686802}
+  - component: {fileID: 1268686803}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -449,6 +450,18 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1268686803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268686798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8c34112e19eb609aac6f1c44d89c735, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1488309366
 GameObject:
   m_ObjectHideFlags: 0
@@ -515,7 +528,7 @@ PanelRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   serializedVersion: 1
   m_PanelSettings: {fileID: 11400000, guid: a588df7b0635cc04a87cd1f4806b9fce, type: 2}

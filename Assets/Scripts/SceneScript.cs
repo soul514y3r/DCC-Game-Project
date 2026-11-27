@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class SceneScript : MonoBehaviour
 {
-    public SceneScript instance;
+    public static SceneScript instance {get; set;}
 
     void Awake()
     {

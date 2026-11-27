@@ -600,6 +600,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba782e21e8c09e8899f339217f439ca5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  enemyObject: {fileID: 11400000, guid: 923185c17f7dfdf058058a5a0c7448b0, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -5,8 +5,6 @@
     background-color: rgb(34, 34, 34);
 }
 
-
-
 .unity-button {
     font-size: 30px;
     align-self: flex-start;
@@ -17,8 +15,6 @@
     border-left-width: 0;
     color: rgb(255, 255, 255);
 }
-
-
 
 .unity-label {
     color: rgb(255, 255, 255);
@@ -38,3 +34,5 @@
     scale: 0.95 0.95;
     transition-duration: 0s;
 }
+
+
