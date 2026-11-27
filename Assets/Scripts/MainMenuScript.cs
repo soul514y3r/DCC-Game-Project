@@ -1,7 +1,4 @@
 using System;
-using System.Collections.Generic;
-using Mono.Cecil.Cil;
-using UnityEditor.Timeline.Actions;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UIElements;
@@ -13,6 +10,7 @@ public class MainMenuScript : MonoBehaviour
     Button EndBut;
 
     public UnityEvent ContinueEvent;
+    public UnityEvent EndEvent;
     
     void Awake()
     {
@@ -32,29 +30,24 @@ public class MainMenuScript : MonoBehaviour
     void OnUI(PanelRenderer renderer, VisualElement Root)
     {
         ContinueBut = Root.Q<Button>("ContinueBut");
-        ContinueBut.clicked += ContinueEvent.Invoke;
+        
         if (ContinueBut == null)
         Debug.LogError("Didn't continue");
         else
         {
             Debug.Log($"Did " + ContinueBut.name);
+            ContinueBut.clicked += ContinueEvent.Invoke;
         }
         
         EndBut = Root.Q<Button>("EndBut");
         if (EndBut == null)
-        Debug.LogError("Didn't End");
+        Debug.LogWarning("Didn't End");
         else
         {
             Debug.Log($"Did " + EndBut.name);
+            EndBut.clicked += EndEvent.Invoke;
         }
         
 
-    }
-    
-
-
-    void Update()
-    {
-        
     }
 }

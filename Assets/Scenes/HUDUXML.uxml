@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/HUD.uss?fileID=7433441132597879392&amp;guid=3852eeea316ba1e2db243869ee09f381&amp;type=3#HUD"/>
+    <ui:VisualElement name="Root" style="flex-grow: 1; flex-direction: column; flex-wrap: nowrap; flex-basis: 0; justify-content: flex-start; align-items: stretch; align-self: stretch; align-content: stretch;">
+        <ui:GroupBox name="HealthBox" style="width: 33%; height: 20%; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; align-self: flex-end; align-content: flex-start; align-items: stretch; flex-direction: column; position: relative; top: 79%; bottom: auto; -unity-text-align: upper-center;">
+            <ui:Label text="Health" name="Health"/>
+        </ui:GroupBox>
+        <ui:GroupBox name="ItemBox" style="width: 33%; height: 20%; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; align-self: center; flex-direction: column; flex-wrap: wrap; top: 79%; position: absolute; bottom: 0%; -unity-text-align: upper-center; left: auto;">
+            <ui:Label text="Items" name="Items" style="flex-wrap: wrap; left: auto; align-self: auto; flex-direction: column; top: auto; right: auto; align-items: auto; flex-basis: auto; flex-shrink: 0; justify-content: space-evenly; align-content: stretch;">
+                <ActionButton text="C.Biscuit" name="CrawlerBiscuit" kind="Consumable" style="align-self: center;"/>
+                <ActionButton text="B.Stick" name="BoomStick" kind="Consumable" style="align-self: center;"/>
+                <ActionButton text="Torch" name="Torch" kind="Consumable" style="align-self: center;"/>
+                <ActionButton text="H.Scroll" name="HealScroll" kind="Consumable" style="left: auto; flex-wrap: nowrap; align-self: center;"/>
+                <ActionButton text="H.Potion" name="HealPotion" kind="Consumable" style="align-self: center; height: 57px;"/>
+                <ActionButton text="M.Potion" name="ManaPotion" kind="Consumable" style="align-self: center;"/>
+            </ui:Label>
+        </ui:GroupBox>
+        <ui:GroupBox name="AttackBox" style="width: 33%; height: 20%; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; top: 79%; position: absolute; flex-wrap: nowrap; flex-direction: row; -unity-text-align: upper-left;">
+            <ui:Label text="Attack" name="Attack" style="align-items: stretch; align-self: auto; -unity-text-align: upper-left; position: relative; top: auto; left: 40%;"/>
+            <ActionButton text="Punch" name="Punch" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 10%;"/>
+            <ActionButton text="Grapple" name="Grapple" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 10%;"/>
+            <ActionButton text="Snap-Kick" name="Snap-kick" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 10%;"/>
+            <ActionButton text="Smush" name="Smush" kind="Attack" class="unity-button" style="left: auto; top: 15%; right: 10%;"/>
+        </ui:GroupBox>
+        <ActionButton enable-rich-text="true" text="" style="width: 656px;"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,40 @@
+:root {
+}
+
+.unity-group-box {
+    background-color: rgb(34, 34, 34);
+}
+
+
+
+.unity-button {
+    font-size: 30px;
+    align-self: flex-start;
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    color: rgb(255, 255, 255);
+}
+
+
+
+.unity-label {
+    color: rgb(255, 255, 255);
+    font-size: 34px;
+}
+
+.unity-button:focus {
+    scale: 1.1 1.1;
+}
+
+.unity-button:hover {
+    scale: 1.15 1.15;
+    transition-duration: 0s;
+}
+
+.unity-button:active {
+    scale: 0.95 0.95;
+    transition-duration: 0s;
+}
