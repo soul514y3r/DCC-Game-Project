@@ -6,6 +6,7 @@ public class EnemyScript : MonoBehaviour
     
     public static EnemyScript Instance {get; set;}
     public EnemyObject enemyObject;
+    [SerializeField] int MaxHP;
 
 
     Animator anim;
@@ -13,6 +14,7 @@ public class EnemyScript : MonoBehaviour
     {
         Instance = this;
         anim = gameObject.GetComponent<Animator>();
+        enemyObject.HP = MaxHP;
     }
 
     public void Attack()
@@ -20,15 +22,15 @@ public class EnemyScript : MonoBehaviour
         anim.SetTrigger("AttackDown");
         
     }
-    public void DealDamage()
+    public void DealDamage(int damage)
     {
-        PlayerScript.Instance.TakeDamage(99999999);
+        PlayerScript.Instance.TakeDamage(damage);
     
     }
 
     public void TakeDamage(int Damage)
     {
-        if(Damage > enemyObject.HP)
+        if(Damage >= enemyObject.HP)
         {
             enemyObject.HP = 0;
             Defeated();
@@ -48,6 +50,10 @@ public class EnemyScript : MonoBehaviour
     {
         Debug.Log("You Won");
         SceneScript.instance.SwitchScene(1);
+    }
+    public void Shake()
+    {
+        ScreenshakeScript.instance.shakeScreen(0.3f, 2,0.01f);
     }
 
 }

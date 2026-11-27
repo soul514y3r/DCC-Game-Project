@@ -29,6 +29,7 @@ public class MainMenuScript : MonoBehaviour
 
     void OnUI(PanelRenderer renderer, VisualElement Root)
     {
+        ScreenshakeScript.instance.root = Root;
         ContinueBut = Root.Q<Button>("ContinueBut");
         
         if (ContinueBut == null)

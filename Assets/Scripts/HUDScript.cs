@@ -26,6 +26,7 @@ public class HUDScript : MonoBehaviour
 
     void OnUI(PanelRenderer renderer, VisualElement Root)
     {
+        ScreenshakeScript.instance.root = Root;
         buttons = Root.Query<ActionButton>().ToList();
         foreach(ActionButton b in buttons)
         {
@@ -43,6 +44,7 @@ public class HUDScript : MonoBehaviour
     void Consume(string Item)
     {
         Debug.Log("You consumed " + Item);
+        PlayerScript.Instance.Heal(10);
         EnemyScript.Instance.Attack();
     }
 
