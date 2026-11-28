@@ -11,8 +11,18 @@ public class PlayerScript : MonoBehaviour
 
     void Awake()
     {
-        Instance = this;
+        if(Instance == null)
+        {
+            Instance = this;
         DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            DestroyImmediate(gameObject);
+            PlayerScript.Instance.Heal(999);
+            Debug.Log("A duplicate soul has invigorated you");
+        }
+        
     }
 
     public void TakeDamage(int Damage)
@@ -40,7 +50,7 @@ public class PlayerScript : MonoBehaviour
     public void Dead()
     {
         Debug.Log("You Dieded");
-        SceneScript.instance.SwitchScene(1);
+        SceneScript.instance.SwitchScene(0);
     }
 
     public void Heal(int heal)

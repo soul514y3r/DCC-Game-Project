@@ -39,6 +39,12 @@ public class HUDScript : MonoBehaviour
             
         }
         Root.dataSource = EnemyScript.Instance;
+
+        ActionButton punchBut = Root.Q<ActionButton>("Punch");
+
+        PlayerInputScript.instance.First = punchBut;
+
+        PlayerInputScript.instance.Focus(punchBut);
     }
 
     void Consume(string Item)

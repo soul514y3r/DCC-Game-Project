@@ -48,6 +48,9 @@ public class MainMenuScript : MonoBehaviour
             Debug.Log($"Did " + EndBut.name);
             EndBut.clicked += EndEvent.Invoke;
         }
+        PlayerInputScript.instance.First = ContinueBut;
+
+        PlayerInputScript.instance.Focus(ContinueBut);
         
 
     }

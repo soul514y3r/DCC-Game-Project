@@ -6,12 +6,12 @@ public class SecretAnimScript : MonoBehaviour
     PanelRenderer renderer;
     Button secretBut;
     public Sprite sprite;
-
+    Animator anim;
     Sprite lastSprite;
 
     void Awake()
     {
-        
+        anim = gameObject.GetComponent<Animator>();
         renderer = gameObject.GetComponent<PanelRenderer>();
     }
 
@@ -29,11 +29,14 @@ public class SecretAnimScript : MonoBehaviour
         secretBut = Root.Q<Button>("SecretBut");
         secretBut.clicked += SecretScript.Instance.KeyInserted;
 
-        
+        PlayerInputScript.instance.Secret = secretBut;
     }
 
     void Update()
     {
+        if(PlayerScript.Instance.IsEmpowered)
+        anim.SetBool("IsUnlocked", true);
+
         if(sprite != lastSprite)
         {
         secretBut.style.backgroundImage = new StyleBackground(sprite);

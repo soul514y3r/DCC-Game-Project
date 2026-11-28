@@ -6,7 +6,7 @@
 }
 
 .unity-button {
-    font-size: 30px;
+    font-size: 25px;
     align-self: flex-start;
     background-color: rgba(0, 0, 0, 0);
     border-top-width: 0;
@@ -14,11 +14,13 @@
     border-bottom-width: 0;
     border-left-width: 0;
     color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/Science_Gothic/ScienceGothic-VariableFont_CTRS,slnt,wdth,wght.ttf?fileID=12800000&guid=1254468f32feceb4fb6facd864e1dcad&type=3#ScienceGothic-VariableFont_CTRS,slnt,wdth,wght");
 }
 
 .unity-label {
     color: rgb(255, 255, 255);
-    font-size: 34px;
+    font-size: 30px;
+    -unity-font-definition: url("project://database/Assets/Science_Gothic/ScienceGothic-VariableFont_CTRS,slnt,wdth,wght.ttf?fileID=12800000&guid=1254468f32feceb4fb6facd864e1dcad&type=3#ScienceGothic-VariableFont_CTRS,slnt,wdth,wght");
 }
 
 .unity-button:focus {
@@ -34,5 +36,3 @@
     scale: 0.95 0.95;
     transition-duration: 0s;
 }
-
-

@@ -17,19 +17,19 @@
             </ui:GroupBox>
             <ui:GroupBox name="AttackBox" style="width: 33%; height: 20%; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; top: 79%; position: absolute; flex-wrap: nowrap; flex-direction: row; -unity-text-align: upper-left;">
                 <ui:Label text="Attack" name="Attack" style="align-items: stretch; align-self: auto; -unity-text-align: upper-left; position: relative; top: auto; left: 40%;"/>
-                <ActionButton text="Punch" name="Punch" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 10%;"/>
-                <ActionButton text="Grapple" name="Grapple" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 10%;"/>
+                <ActionButton text="Punch" name="Punch" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 17%;"/>
+                <ActionButton text="Grapple" name="Grapple" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 16%;"/>
                 <ActionButton text="Snap-Kick" name="Snap-kick" kind="Attack" class="unity-button" style="top: 15%; left: auto; right: 10%;"/>
                 <ActionButton text="Smush" name="Smush" kind="Attack" class="unity-button" style="left: auto; top: 15%; right: 10%;"/>
             </ui:GroupBox>
         </ui:VisualElement>
         <ui:GroupBox name="EnemyBar" style="position: absolute; top: 2%; left: 25%; right: auto; bottom: auto; width: 50%; height: 8%; align-self: flex-end; align-content: flex-start; align-items: stretch; border-top-left-radius: 44px; border-top-right-radius: 44px; border-bottom-right-radius: 44px; border-bottom-left-radius: 44px; border-top-width: 4px; border-right-width: 4px; border-bottom-width: 4px; border-left-width: 4px; border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); flex-direction: row;">
-            <ui:Label text="Rage Elemental" name="Name" data-source-type="EnemyScript, Assembly-CSharp" data-source-path="Name" data-source="project://database/Assets/Scripts/EnemyObject.asset?fileID=11400000&amp;guid=923185c17f7dfdf058058a5a0c7448b0&amp;type=2#EnemyObject" style="width: 70%; height: 100%; align-self: flex-start; align-content: flex-end; font-size: 50px; -unity-text-align: upper-center; white-space: nowrap; align-items: stretch; top: auto; left: auto;">
+            <ui:Label text="Rage Elemental" name="Name" data-source-type="EnemyScript, Assembly-CSharp" data-source-path="Name" data-source="project://database/Assets/Scripts/EnemyObject.asset?fileID=11400000&amp;guid=923185c17f7dfdf058058a5a0c7448b0&amp;type=2#EnemyObject" style="width: 70%; height: 100%; align-self: flex-start; align-content: flex-end; font-size: 45px; -unity-text-align: upper-center; white-space: nowrap; align-items: stretch; top: -10%; left: auto;">
                 <Bindings>
                     <ui:DataBinding property="text" data-source="project://database/Assets/Scripts/EnemyObject.asset?fileID=11400000&amp;guid=923185c17f7dfdf058058a5a0c7448b0&amp;type=2#EnemyObject" data-source-path="Name" binding-mode="ToTarget"/>
                 </Bindings>
             </ui:Label>
-            <ui:Label text="HP: 9999999" name="HP" style="width: 39%; height: 100%; font-size: 50px; left: -10%;">
+            <ui:Label text="HP: 9999999" name="HP" style="width: 39%; height: 100%; font-size: 40px; left: -10%;">
                 <Bindings>
                     <ui:DataBinding property="text" data-source="project://database/Assets/Scripts/EnemyObject.asset?fileID=11400000&amp;guid=923185c17f7dfdf058058a5a0c7448b0&amp;type=2#EnemyObject" data-source-path="Health" binding-mode="ToTarget"/>
                 </Bindings>

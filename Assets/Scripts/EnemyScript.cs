@@ -49,7 +49,7 @@ public class EnemyScript : MonoBehaviour
     public void Defeated()
     {
         Debug.Log("You Won");
-        SceneScript.instance.SwitchScene(1);
+        SceneScript.instance.SwitchScene(0);
     }
     public void Shake()
     {
