@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
@@ -11,16 +12,20 @@ public class PlayerInputScript : MonoBehaviour
    public VisualElement Secret;
    public List<VisualElement> elements = new List<VisualElement>();
 
+
    InputAction SecretSwitchAction;
+
 
     void Awake()
     {
+
         instance = this;
         SecretSwitchAction = InputSystem.actions.FindAction("SecretSwitch");
+
     }
     void OnEnable()
     {
-        SecretSwitchAction.performed += SecretFocus; 
+        SecretSwitchAction.performed += SecretFocus;
     }
     void OnDisable()
     {

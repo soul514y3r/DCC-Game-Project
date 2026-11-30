@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UIElements;
@@ -50,8 +51,18 @@ public class MainMenuScript : MonoBehaviour
         }
         PlayerInputScript.instance.First = ContinueBut;
 
-        PlayerInputScript.instance.Focus(ContinueBut);
-        
+        //PlayerInputScript.instance.Focus(ContinueBut);
+        StartCoroutine(fuckingFocus(ContinueBut));
 
     }
+
+    IEnumerator fuckingFocus(VisualElement element)
+    {
+        yield return new WaitForSecondsRealtime(1);
+        PlayerInputScript.instance.Focus(element);
+    }
+
+
+
+
 }

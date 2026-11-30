@@ -35,13 +35,16 @@ public class PlayerScript : MonoBehaviour
         else
         {
             playerObject.HP -= Damage;
+            
         }
+        HitStopScript.instance.StartHitstop(0.3f, 0.6f);
     
         
     }
     public void DealDamage()
     {
         EnemyScript.Instance.TakeDamage(10);
+        
     }
     public void Smite()
     {

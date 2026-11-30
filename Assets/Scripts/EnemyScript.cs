@@ -39,6 +39,7 @@ public class EnemyScript : MonoBehaviour
         {
             enemyObject.HP -= Damage;
         }
+        HitStopScript.instance.StartHitstop(0.3f, 0.6f);
     
         
     }

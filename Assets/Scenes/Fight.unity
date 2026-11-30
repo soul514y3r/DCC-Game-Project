@@ -348,6 +348,8 @@ GameObject:
   - component: {fileID: 549182152}
   - component: {fileID: 549182155}
   - component: {fileID: 549182156}
+  - component: {fileID: 549182157}
+  - component: {fileID: 549182158}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -485,6 +487,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8c34112e19eb609aac6f1c44d89c735, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenshakeScript
+--- !u!114 &549182157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549182151}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b94167f30c6292cfd8e199f52c3d6158, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneScript
+--- !u!114 &549182158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549182151}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8368318c9c2116706a10efcb6368ed5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitStopScript
 --- !u!1 &1954449999
 GameObject:
   m_ObjectHideFlags: 0

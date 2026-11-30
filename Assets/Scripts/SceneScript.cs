@@ -1,4 +1,7 @@
+using System;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 
 public class SceneScript : MonoBehaviour
@@ -8,10 +11,30 @@ public class SceneScript : MonoBehaviour
     void Awake()
     {
         instance = this;
+        StartCoroutine(FadeOut());
+        
     }
+    void OnDestroy()
+    {
+        instance = null;
+    }
+
     public void SwitchScene(int sceneindx)
     {
+        StartCoroutine(Switching(sceneindx));
+    
+    }
+    
+    IEnumerator Switching(int sceneindx)
+    {
+        
+        yield return StartCoroutine(FadeScript.instance.FadeIn(1));
         SceneManager.LoadScene(sceneindx,LoadSceneMode.Single);
+        
+    }
+    IEnumerator FadeOut()
+    {
+        yield return StartCoroutine(FadeScript.instance.FadeOut(0));
     }
     public void Exit()
     {

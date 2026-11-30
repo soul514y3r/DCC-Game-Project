@@ -201,6 +201,7 @@ GameObject:
   - component: {fileID: 536761592}
   - component: {fileID: 536761594}
   - component: {fileID: 536761595}
+  - component: {fileID: 536761597}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -252,7 +253,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
   m_Actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  m_NotificationBehavior: 0
+  m_NotificationBehavior: 3
   m_UIInputModule: {fileID: 1811240567}
   m_DeviceLostEvent:
     m_PersistentCalls:
@@ -281,6 +282,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 19efb62180e7125fc990549d7f49193b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &536761597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 536761591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2184b768478f3ac180328465e616e02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeScript
+  Intensity: 0
+  Mult: 2
+  Pow: 6.5
+  materials:
+  - {fileID: 2100000, guid: bc238fe3fe14bd0dd8925493268b5f98, type: 2}
+  - {fileID: 2100000, guid: 8b7d982bfbe0534ac8612e39ed58a3fe, type: 2}
 --- !u!1 &823387952
 GameObject:
   m_ObjectHideFlags: 0
@@ -374,7 +393,6 @@ GameObject:
   - component: {fileID: 1252473755}
   - component: {fileID: 1252473754}
   - component: {fileID: 1252473756}
-  - component: {fileID: 1252473757}
   m_Layer: 5
   m_Name: Main Menu
   m_TagString: Untagged
@@ -470,7 +488,7 @@ MonoBehaviour:
   ContinueEvent:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1252473757}
+      - m_Target: {fileID: 1268686804}
         m_TargetAssemblyTypeName: SceneScript, Assembly-CSharp
         m_MethodName: SwitchScene
         m_Mode: 3
@@ -485,7 +503,7 @@ MonoBehaviour:
   EndEvent:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1252473757}
+      - m_Target: {fileID: 1268686804}
         m_TargetAssemblyTypeName: SceneScript, Assembly-CSharp
         m_MethodName: Exit
         m_Mode: 1
@@ -509,18 +527,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &1252473757
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1252473753}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b94167f30c6292cfd8e199f52c3d6158, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!1 &1268686798
 GameObject:
   m_ObjectHideFlags: 0
@@ -534,6 +540,7 @@ GameObject:
   - component: {fileID: 1268686799}
   - component: {fileID: 1268686802}
   - component: {fileID: 1268686803}
+  - component: {fileID: 1268686804}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -638,7 +645,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -671,6 +678,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8c34112e19eb609aac6f1c44d89c735, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &1268686804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268686798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b94167f30c6292cfd8e199f52c3d6158, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneScript
 --- !u!1 &1488309366
 GameObject:
   m_ObjectHideFlags: 0
