@@ -46,6 +46,7 @@ public class EnemyScript : MonoBehaviour
     }
     public void GetSmitten()
     {
+        enemyObject.HP = 0;
         Defeated();
     }
     public void Defeated()
