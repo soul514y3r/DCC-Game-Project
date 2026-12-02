@@ -34,6 +34,9 @@ public class SecretAnimScript : MonoBehaviour
 
     void Update()
     {
+        if(PlayerScript.Instance.HasSecretKey)
+        {
+            secretBut.style.display = DisplayStyle.Flex;
         if(PlayerScript.Instance.IsEmpowered)
         anim.SetBool("IsUnlocked", true);
 
@@ -41,7 +44,13 @@ public class SecretAnimScript : MonoBehaviour
         {
         secretBut.style.backgroundImage = new StyleBackground(sprite);
         lastSprite = sprite;
+        } 
         }
+        else
+        {
+            secretBut.style.display = DisplayStyle.None;
+        }
+        
     }
 }
 

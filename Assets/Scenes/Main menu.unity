@@ -203,6 +203,7 @@ GameObject:
   - component: {fileID: 536761595}
   - component: {fileID: 536761597}
   - component: {fileID: 536761598}
+  - component: {fileID: 536761599}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -222,7 +223,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1a4baf08666b1e3f5985b575454bd6d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
-  HasSecretKey: 1
+  HasSecretKey: 0
   IsEmpowered: 0
   playerObject: {fileID: 11400000, guid: d0c22c2b1c9237487937654b0bc65b5e, type: 2}
   MaxHP: 100
@@ -317,6 +318,19 @@ MonoBehaviour:
   timeMult: 0.02
   max: 0.5
   min: 0.3
+--- !u!114 &536761599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 536761591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37352cb019f7dc7b89ccd80cd538165a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PixelateScript
+  Pixelate: {fileID: 2100000, guid: 8d7448033d73e13daa57db97805b246c, type: 2}
 --- !u!1 &823387952
 GameObject:
   m_ObjectHideFlags: 0
