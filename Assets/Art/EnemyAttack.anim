@@ -22,7 +22,7 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -9137380441495159238, guid: dda7061401322bb6abec3b4cd21519c4, type: 3}
-    - time: 0.16666667
+    - time: 0.25
       value: {fileID: -584605581414266835, guid: 0fc756e0f847534fda0bbaeac2485786, type: 3}
     - time: 0.5833333
       value: {fileID: -584605581414266835, guid: 0fc756e0f847534fda0bbaeac2485786, type: 3}
@@ -77,17 +77,17 @@ AnimationClip:
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
   m_Events:
-  - time: 0.16666667
-    functionName: Shake
-    data: 
-    objectReferenceParameter: {fileID: 0}
-    floatParameter: 0
-    intParameter: 0
-    messageOptions: 0
-  - time: 0.16666667
+  - time: 0.25
     functionName: DealDamage
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 50
+    messageOptions: 0
+  - time: 0.25
+    functionName: Shake
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
     messageOptions: 0

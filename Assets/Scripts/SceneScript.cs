@@ -25,7 +25,7 @@ public class SceneScript : MonoBehaviour
     
     }
     
-    IEnumerator Switching(int sceneindx)
+    public IEnumerator Switching(int sceneindx)
     {
         
         yield return StartCoroutine(FadeScript.instance.FadeIn(1));

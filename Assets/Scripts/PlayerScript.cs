@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 
@@ -53,7 +54,14 @@ public class PlayerScript : MonoBehaviour
     public void Dead()
     {
         Debug.Log("You Dieded");
-        SceneScript.instance.SwitchScene(0);
+        StartCoroutine(Die());
+        
+    }
+    IEnumerator Die()
+    {
+        yield return VignetteScript.Instance.PulseIn(1.5f, 0.0001f);
+        yield return SceneScript.instance.Switching(0);
+        VignetteScript.Instance.Vignette.SetFloat("_Mult", 0.3f);
     }
 
     public void Heal(int heal)

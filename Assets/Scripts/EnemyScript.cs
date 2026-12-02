@@ -1,4 +1,5 @@
 
+using System.Collections;
 using UnityEngine;
 
 public class EnemyScript : MonoBehaviour
@@ -50,6 +51,14 @@ public class EnemyScript : MonoBehaviour
     public void Defeated()
     {
         Debug.Log("You Won");
+        StartCoroutine(Die());
+        
+    }
+
+    IEnumerator Die()
+    {
+        anim.SetBool("isDead", true);
+        yield return new WaitForSeconds(3);
         SceneScript.instance.SwitchScene(0);
     }
     public void Shake()

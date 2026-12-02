@@ -60,9 +60,11 @@ public class HUDScript : MonoBehaviour
         if(PlayerScript.Instance.IsEmpowered)
         PlayerScript.Instance.Smite();
         else
+        {
         PlayerScript.Instance.DealDamage();
-        
         EnemyScript.Instance.Attack();
+        }
+        
     }
 
 }
